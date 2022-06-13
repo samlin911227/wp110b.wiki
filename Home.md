@@ -30,7 +30,7 @@ HTML<img>標籤用於在網頁中嵌入圖像。
 
 ## HTML文件路徑
 
-`1. <img src="圖片.jpg"> | “picture.jpg”文件與當前頁面位於同一文件夾中`
-`2. <img src="圖像/圖片.jpg"> | “picture.jpg”文件位於當前文件夾中的images文件夾中`
-`3. <img src="/images/picture.jpg"> | “picture.jpg”文件位於當前網頁根目錄下的 images 文件夾中`
-`4. <img src="../picture.jpg"> | “picture.jpg”文件位於當前文件夾的上一級文件夾中`
+`1. <img src="圖片.jpg"> | “picture.jpg”文件與當前頁面位於同一文件夾中`<br>
+`2. <img src="圖像/圖片.jpg"> | “picture.jpg”文件位於當前文件夾中的images文件夾中`<br>
+`3. <img src="/images/picture.jpg"> | “picture.jpg”文件位於當前網頁根目錄下的 images 文件夾中`<br>
+`4. <img src="../picture.jpg"> | “picture.jpg”文件位於當前文件夾的上一級文件夾中`<br>
